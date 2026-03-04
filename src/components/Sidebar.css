@@ -1,0 +1,154 @@
+.left-sidebar {
+    width: 260px;
+    background-color: var(--surface2);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    user-select: none;
+}
+
+.sidebar-tabs {
+    display: flex;
+    border-bottom: 1px solid var(--border);
+}
+
+.sidebar-tab {
+    flex: 1;
+    padding: 12px 0;
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.sidebar-tab:hover {
+    color: var(--text);
+}
+
+.sidebar-tab.active {
+    color: var(--text);
+    border-bottom: 2px solid var(--accent);
+}
+
+.search-bar {
+    padding: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 8px 12px;
+    background-color: var(--surface1);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.search-bar input:focus {
+    border-color: var(--accent);
+}
+
+.layer-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 8px 0;
+}
+
+.canvas-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.layer-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    position: relative;
+    gap: 8px;
+}
+
+.child-item {
+    padding-left: 42px;
+    /* Indent children */
+}
+
+.layer-item:hover {
+    background-color: var(--surface3);
+}
+
+.layer-item.active {
+    background-color: rgba(0, 153, 255, 0.15);
+}
+
+.layer-toggle-btn {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    width: 20px;
+    height: 20px;
+}
+
+.layer-toggle-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--text);
+}
+
+.layer-icon {
+    flex-shrink: 0;
+}
+
+.layer-name {
+    flex: 1;
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.layer-input {
+    flex: 1;
+    font-size: 13px;
+    background-color: var(--surface1);
+    color: var(--text);
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    padding: 2px 6px;
+    margin-left: -7px;
+    outline: none;
+    font-family: inherit;
+}
+
+.layer-edit-hint {
+    opacity: 0;
+    color: var(--text-muted);
+    transition: opacity 0.2s;
+}
+
+.layer-item:hover .layer-edit-hint {
+    opacity: 1;
+}
+
+.layer-empty-state {
+    padding: 32px 24px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.5;
+}

@@ -1,4 +1,4 @@
-import { MousePointer2, PenTool, Square, Hand, ZoomIn, ZoomOut } from 'lucide-react';
+import { MousePointer2, PenTool } from 'lucide-react';
 import type { ToolType } from '../types/vector';
 import './Bottombar.css';
 

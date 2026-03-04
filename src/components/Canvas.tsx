@@ -17,7 +17,6 @@ export default function Canvas({ activeTool, layers, setLayers, selectedLayerId,
     const {
         drawingPathId,
         mousePos,
-        dragTarget,
         hoveredInsertPoint,
         onCanvasPointerDown,
         onCanvasFramePointerDown,
@@ -27,7 +26,6 @@ export default function Canvas({ activeTool, layers, setLayers, selectedLayerId,
         onPathPointerDown,
         onPointerMove,
         onPointerUp,
-        getSvgCoordinates,
     } = usePenTool(activeTool, layers, setLayers, setSelectedLayerId, selectedLayerId, activeNodeId, setActiveNodeId);
 
     // Extract layers by type
